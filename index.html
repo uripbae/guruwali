@@ -1,0 +1,1574 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catatan Penting Guru Wali</title>
+    
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons for attractive icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Custom CSS for 3D effects and overall theme */
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        }
+
+        /* 3D Card Container */
+        .card-container {
+            perspective: 1000px;
+        }
+
+        /* The card itself with transition */
+        .card {
+            transition: transform 0.6s, box-shadow 0.6s;
+            transform-style: preserve-3d;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1), 0 6px 6px rgba(0,0,0,0.1);
+        }
+
+        /* Hover effect to create a 3D lift and rotation */
+        .card-container:hover .card {
+            transform: rotateY(10deg) rotateX(5deg) scale(1.05);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2), 0 15px 12px rgba(0,0,0,0.15);
+        }
+        
+        /* Custom gradient for header text */
+        .gradient-text {
+            background-image: linear-gradient(to right, #4f46e5, #ec4899);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        
+        /* Modal and Page transition styles */
+        .hidden-page {
+            display: none;
+        }
+        
+        /* Custom style for form fields focus */
+        .form-input:focus {
+            border-color: #4f46e5;
+            box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.3);
+        }
+    </style>
+</head>
+<body class="text-gray-800 antialiased">
+
+    <!-- Main Page Container -->
+    <div id="main-page" class="container mx-auto p-4 md:p-8 lg:p-12">
+        <!-- Header Section -->
+        <header class="text-center mb-16">
+            <h1 class="gradient-text text-4xl md:text-6xl font-extrabold mb-4">
+                Panduan Esensial Guru Wali
+            </h1>
+            <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto">
+                Sebuah dasbor interaktif untuk memahami peran, tugas, dan pentingnya Guru Wali dalam pengembangan holistik siswa.
+            </p>
+        </header>
+
+        <!-- Main Grid for Roles and Tasks -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-10">
+            
+            <!-- Card 1: Pendampingan Holistik (Navigator) -->
+            <div id="open-holistik-page" class="card-container cursor-pointer">
+                <div class="card bg-white rounded-2xl p-6 h-full flex flex-col items-center text-center">
+                    <div class="bg-indigo-100 p-4 rounded-full mb-4">
+                        <i data-lucide="brain-circuit" class="w-10 h-10 text-indigo-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Pendampingan Holistik</h3>
+                    <p class="text-gray-600 text-sm">
+                        Membimbing siswa secara menyeluruh, mencakup aspek akademik, karakter, keterampilan, dan kompetensi. Klik untuk detail.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 2: Pendampingan Jangka Panjang (Navigator) -->
+            <div id="open-jangka-panjang-page" class="card-container cursor-pointer">
+                <div class="card bg-white rounded-2xl p-6 h-full flex flex-col items-center text-center">
+                    <div class="bg-pink-100 p-4 rounded-full mb-4">
+                        <i data-lucide="calendar-clock" class="w-10 h-10 text-pink-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Pendampingan Jangka Panjang</h3>
+                    <p class="text-gray-600 text-sm">Menjadi figur pendamping yang konsisten dari awal masuk hingga lulus. Klik untuk mengelola data.</p>
+                </div>
+            </div>
+            
+            <!-- Card 3: Jembatan Komunikasi (Navigator) -->
+            <div id="open-komunikasi-page" class="card-container cursor-pointer">
+                <div class="card bg-white rounded-2xl p-6 h-full flex flex-col items-center text-center">
+                    <div class="bg-teal-100 p-4 rounded-full mb-4">
+                        <i data-lucide="building" class="w-10 h-10 text-teal-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Jembatan Komunikasi</h3>
+                    <p class="text-gray-600 text-sm">Penghubung antara siswa, orang tua, dan sekolah. Klik untuk melihat daftar komunikasi.</p>
+                </div>
+            </div>
+            
+            <!-- Card 4: Pengembangan Karakter (Navigator) -->
+            <div id="open-karakter-page" class="card-container cursor-pointer">
+                <div class="card bg-white rounded-2xl p-6 h-full flex flex-col items-center text-center">
+                    <div class="bg-amber-100 p-4 rounded-full mb-4">
+                        <i data-lucide="shield-check" class="w-10 h-10 text-amber-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Pengembangan Karakter</h3>
+                    <p class="text-gray-600 text-sm">Membimbing sopan santun, etika, dan nilai-nilai moral. Klik untuk detail.</p>
+                </div>
+            </div>
+            
+            <!-- Card 5: Pengelolaan Kelas (Navigator) -->
+            <div id="open-pengelolaan-page" class="card-container cursor-pointer">
+                <div class="card bg-white rounded-2xl p-6 h-full flex flex-col items-center text-center">
+                    <div class="bg-sky-100 p-4 rounded-full mb-4">
+                        <i data-lucide="clipboard-list" class="w-10 h-10 text-sky-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Pengelolaan Kelas</h3>
+                    <p class="text-gray-600 text-sm">Membina disiplin, administrasi, dan catatan kemajuan. Klik untuk administrasi.</p>
+                </div>
+            </div>
+
+            <!-- Card 6: Pemantauan Perkembangan (Navigator) -->
+            <div id="open-pemantauan-page" class="card-container cursor-pointer">
+                <div class="card bg-white rounded-2xl p-6 h-full flex flex-col items-center text-center">
+                    <div class="bg-rose-100 p-4 rounded-full mb-4">
+                        <i data-lucide="bar-chart-3" class="w-10 h-10 text-rose-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Pemantauan Perkembangan</h3>
+                    <p class="text-gray-600 text-sm">Mengamati perkembangan akademik dan sosial siswa. Klik untuk detail.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Difference Section -->
+        <section class="mt-20 bg-gradient-to-br from-indigo-600 to-purple-600 text-white rounded-3xl p-8 md:p-12">
+            <h2 class="text-3xl font-bold text-center mb-8">Perbedaan Kunci: Guru Wali vs. Wali Kelas</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-center">
+                <div>
+                    <h4 class="text-2xl font-semibold mb-3">Guru Wali</h4>
+                    <ul class="space-y-2 text-indigo-100">
+                        <li class="flex items-center justify-center"><i data-lucide="check-circle-2" class="w-5 h-5 mr-2 text-green-300"></i>Pendampingan Holistik & Jangka Panjang</li>
+                        <li class="flex items-center justify-center"><i data-lucide="check-circle-2" class="w-5 h-5 mr-2 text-green-300"></i>Fokus pada Perkembangan Siswa Utuh</li>
+                        <li class="flex items-center justify-center"><i data-lucide="check-circle-2" class="w-5 h-5 mr-2 text-green-300"></i>Relasi Mendalam & Berkelanjutan</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-2xl font-semibold mb-3">Wali Kelas</h4>
+                    <ul class="space-y-2 text-indigo-100">
+                        <li class="flex items-center justify-center"><i data-lucide="x-circle" class="w-5 h-5 mr-2 text-red-300"></i>Pengelolaan Kelas per Tahun Ajaran</li>
+                        <li class="flex items-center justify-center"><i data-lucide="x-circle" class="w-5 h-5 mr-2 text-red-300"></i>Fokus pada Administrasi & Disiplin</li>
+                        <li class="flex items-center justify-center"><i data-lucide="x-circle" class="w-5 h-5 mr-2 text-red-300"></i>Relasi Terbatas Satu Tahun</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="mt-20 border-t pt-8 text-center text-gray-500 text-sm">
+            <p>Peran ini diatur dalam <span class="font-semibold text-gray-700">Permendikdasmen Nomor 11 Tahun 2025</span>.</p>
+            <p class="mt-2">Dasbor Interaktif Guru Wali &copy; 2025</p>
+        </footer>
+    </div>
+    
+    <!-- Holistik Page Container -->
+    <div id="holistik-page" class="hidden-page container mx-auto p-4 md:p-8 lg:p-12">
+        <header class="text-center mb-12">
+            <button id="back-to-main-from-holistik" class="flex items-center text-indigo-600 hover:text-indigo-800 transition-colors mb-6 mx-auto">
+                <i data-lucide="arrow-left-circle" class="w-6 h-6 mr-2"></i>
+                Kembali ke Menu Utama
+            </button>
+            <h1 class="gradient-text text-4xl md:text-5xl font-extrabold mb-3">
+                Pilar Pendampingan Holistik
+            </h1>
+            <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                Setiap aspek penting untuk pertumbuhan siswa yang utuh dan seimbang.
+            </p>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-10 max-w-4xl mx-auto">
+            <!-- Akademik Card - MODIFIED TO BE CLICKABLE -->
+            <div id="open-akademik-form" class="card-container cursor-pointer">
+                <div class="card bg-white rounded-2xl p-6 h-full flex flex-col items-center text-center hover:bg-blue-50">
+                    <div class="bg-blue-100 p-4 rounded-full mb-4">
+                        <i data-lucide="book-open" class="w-10 h-10 text-blue-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Akademik</h3>
+                    <p class="text-gray-600 text-sm">Membantu siswa menemukan strategi belajar yang efektif dan mengatasi kesulitan akademik. **Klik untuk Form Pendampingan.**</p>
+                </div>
+            </div>
+            <!-- Karakter Card - MODIFIED TO BE CLICKABLE -->
+            <div id="open-karakter-form" class="card-container cursor-pointer">
+                <div class="card bg-white rounded-2xl p-6 h-full flex flex-col items-center text-center hover:bg-green-50">
+                    <div class="bg-green-100 p-4 rounded-full mb-4">
+                        <i data-lucide="user-check" class="w-10 h-10 text-green-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Karakter</h3>
+                    <p class="text-gray-600 text-sm">Membimbing pembentukan akhlak mulia, etika, dan nilai-nilai positif. **Klik untuk Form Pendampingan.**</p>
+                </div>
+            </div>
+            <!-- Keterampilan Card - MODIFIED TO BE CLICKABLE -->
+            <div id="open-keterampilan-form" class="card-container cursor-pointer">
+                <div class="card bg-white rounded-2xl p-6 h-full flex flex-col items-center text-center hover:bg-yellow-50">
+                    <div class="bg-yellow-100 p-4 rounded-full mb-4">
+                        <i data-lucide="lightbulb" class="w-10 h-10 text-yellow-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Keterampilan</h3>
+                    <p class="text-gray-600 text-sm">Mendorong siswa untuk mengembangkan bakat dan minat di luar kelas. **Klik untuk Form Pendampingan.**</p>
+                </div>
+            </div>
+            <!-- Kompetensi Card -->
+            <div id="open-kompetensi-form" class="card-container cursor-pointer">
+                <div class="card bg-white rounded-2xl p-6 h-full flex flex-col items-center text-center hover:bg-purple-50">
+                    <div class="bg-purple-100 p-4 rounded-full mb-4">
+                        <i data-lucide="award" class="w-10 h-10 text-purple-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Kompetensi</h3>
+                    <p class="text-gray-600 text-sm">Mempersiapkan siswa dengan kompetensi relevan seperti literasi digital dan berpikir kritis. **Klik untuk Form Pendampingan.**</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Jangka Panjang Page Container (Existing Hidden) -->
+    <div id="jangka-panjang-page" class="hidden-page container mx-auto p-4 md:p-8 lg:p-12">
+        <header class="text-center mb-12">
+            <button id="back-to-main-from-jangka" class="flex items-center text-pink-600 hover:text-pink-800 transition-colors mb-6 mx-auto">
+                <i data-lucide="arrow-left-circle" class="w-6 h-6 mr-2"></i>
+                Kembali ke Menu Utama
+            </button>
+            <h1 class="gradient-text text-4xl md:text-5xl font-extrabold mb-3">
+                Manajemen Pendampingan Jangka Panjang
+            </h1>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                Mengelola rekam jejak siswa secara konsisten dari awal masuk hingga lulus untuk memastikan perkembangan yang berkelanjutan.
+            </p>
+        </header>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 max-w-6xl mx-auto">
+            
+            <!-- Menu 1: Profil Awal Siswa -->
+            <div class="card-container cursor-pointer open-jangka-panjang-form" data-type="Profil Awal Siswa">
+                <div class="card bg-white rounded-2xl p-5 h-full flex flex-col items-center text-center hover:bg-pink-50">
+                    <div class="bg-pink-100 p-3 rounded-full mb-3">
+                        <i data-lucide="user-plus" class="w-8 h-8 text-pink-600"></i>
+                    </div>
+                    <h3 class="text-lg font-bold">Profil Awal Siswa</h3>
+                    <p class="text-gray-600 text-xs">Pencatatan data awal, harapan, dan potensi siswa saat pertama kali masuk. <strong>Klik untuk mencatat.</strong></p>
+                </div>
+            </div>
+
+            <!-- Menu 2: Rencana Pengembangan Diri (RPD) -->
+            <div class="card-container cursor-pointer open-jangka-panjang-form" data-type="Rencana Pengembangan Diri">
+                <div class="card bg-white rounded-2xl p-5 h-full flex flex-col items-center text-center hover:bg-pink-50">
+                    <div class="bg-pink-100 p-3 rounded-full mb-3">
+                        <i data-lucide="clipboard-edit" class="w-8 h-8 text-pink-600"></i>
+                    </div>
+                    <h3 class="text-lg font-bold">Rencana Pengembangan Diri</h3>
+                    <p class="text-gray-600 text-xs">Menyusun dan memantau rencana target akademik dan non-akademik bersama siswa. <strong>Klik untuk mencatat.</strong></p>
+                </div>
+            </div>
+
+            <!-- Menu 3: Catatan Perkembangan Tahunan -->
+            <div class="card-container cursor-pointer open-jangka-panjang-form" data-type="Catatan Perkembangan Tahunan">
+                <div class="card bg-white rounded-2xl p-5 h-full flex flex-col items-center text-center hover:bg-pink-50">
+                    <div class="bg-pink-100 p-3 rounded-full mb-3">
+                        <i data-lucide="calendar-days" class="w-8 h-8 text-pink-600"></i>
+                    </div>
+                    <h3 class="text-lg font-bold">Catatan Perkembangan Tahunan</h3>
+                    <p class="text-gray-600 text-xs">Evaluasi dan pencatatan pencapaian serta tantangan siswa setiap akhir tahun ajaran. <strong>Klik untuk mencatat.</strong></p>
+                </div>
+            </div>
+            
+            <!-- Menu 4: Portofolio Karya Siswa -->
+            <div class="card-container cursor-pointer open-jangka-panjang-form" data-type="Portofolio Karya Siswa">
+                <div class="card bg-white rounded-2xl p-5 h-full flex flex-col items-center text-center hover:bg-pink-50">
+                    <div class="bg-pink-100 p-3 rounded-full mb-3">
+                        <i data-lucide="folder-kanban" class="w-8 h-8 text-pink-600"></i>
+                    </div>
+                    <h3 class="text-lg font-bold">Portofolio Karya Siswa</h3>
+                    <p class="text-gray-600 text-xs">Mengumpulkan dan mengelola karya-karya terbaik siswa sebagai bukti perkembangan. <strong>Klik untuk mencatat.</strong></p>
+                </div>
+            </div>
+
+            <!-- Menu 5: Persiapan Karir & Studi Lanjut -->
+            <div class="card-container cursor-pointer open-jangka-panjang-form" data-type="Persiapan Karir & Studi Lanjut">
+                <div class="card bg-white rounded-2xl p-5 h-full flex flex-col items-center text-center hover:bg-pink-50">
+                    <div class="bg-pink-100 p-3 rounded-full mb-3">
+                        <i data-lucide="graduation-cap" class="w-8 h-8 text-pink-600"></i>
+                    </div>
+                    <h3 class="text-lg font-bold">Persiapan Karir & Studi Lanjut</h3>
+                    <p class="text-gray-600 text-xs">Pendampingan siswa di tingkat akhir untuk memilih jurusan kuliah atau jalur karir. <strong>Klik untuk mencatat.</strong></p>
+                </div>
+            </div>
+
+            <!-- Menu 6: Laporan Akhir & Alumni -->
+            <div class="card-container cursor-pointer open-jangka-panjang-form" data-type="Laporan Akhir & Alumni">
+                <div class="card bg-white rounded-2xl p-5 h-full flex flex-col items-center text-center hover:bg-pink-50">
+                    <div class="bg-pink-100 p-3 rounded-full mb-3">
+                        <i data-lucide="archive" class="w-8 h-8 text-pink-600"></i>
+                    </div>
+                    <h3 class="text-lg font-bold">Laporan Akhir & Alumni</h3>
+                    <p class="text-gray-600 text-xs">Membuat rekapitulasi perkembangan total selama di sekolah dan data alumni. <strong>Klik untuk mencatat.</strong></p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    
+    <!-- Komunikasi Page Container (Existing Hidden) -->
+    <div id="komunikasi-page" class="hidden-page container mx-auto p-4 md:p-8 lg:p-12">
+        <!-- Content remains unchanged for Komunikasi -->
+        <header class="text-center mb-12">
+            <button id="back-to-main-from-komunikasi" class="flex items-center text-teal-600 hover:text-teal-800 transition-colors mb-6 mx-auto">
+                <i data-lucide="arrow-left-circle" class="w-6 h-6 mr-2"></i>
+                Kembali ke Menu Utama
+            </button>
+            <h1 class="gradient-text text-4xl md:text-5xl font-extrabold mb-3">
+                Jembatan Komunikasi Guru Wali
+            </h1>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                Fungsi Guru Wali sebagai penghubung di berbagai lini.
+            </p>
+        </header>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 max-w-6xl mx-auto">
+            
+            <!-- Menu: Komunikasi Siswa -->
+            <div id="open-komunikasi-form-btn" class="card-container cursor-pointer">
+                <div class="card bg-white rounded-2xl p-5 h-full flex flex-col items-center text-center hover:bg-teal-50">
+                    <div class="bg-teal-100 p-3 rounded-full mb-3">
+                        <i data-lucide="user" class="w-8 h-8 text-teal-600"></i>
+                    </div>
+                    <h3 class="text-lg font-bold">Komunikasi Siswa</h3>
+                    <p class="text-gray-600 text-xs">Sesi konseling & motivasi perorangan. Klik untuk mencatat.</p>
+                </div>
+            </div>
+
+            <!-- Menu: Komunikasi Orang Tua -->
+            <div id="open-komunikasi-form-btn" class="card-container cursor-pointer">
+                <div class="card bg-white rounded-2xl p-5 h-full flex flex-col items-center text-center hover:bg-teal-50">
+                    <div class="bg-teal-100 p-3 rounded-full mb-3">
+                        <i data-lucide="users" class="w-8 h-8 text-teal-600"></i>
+                    </div>
+                    <h3 class="text-lg font-bold">Komunikasi Orang Tua</h3>
+                    <p class="text-gray-600 text-xs">Pelaporan kemajuan dan koordinasi masalah. Klik untuk mencatat.</p>
+                </div>
+            </div>
+
+            <!-- Menu: Komunikasi Guru Lain -->
+            <div id="open-komunikasi-form-btn" class="card-container cursor-pointer">
+                <div class="card bg-white rounded-2xl p-5 h-full flex flex-col items-center text-center hover:bg-teal-50">
+                    <div class="bg-teal-100 p-3 rounded-full mb-3">
+                        <i data-lucide="network" class="w-8 h-8 text-teal-600"></i>
+                    </div>
+                    <h3 class="text-lg font-bold">Komunikasi Guru Lain</h3>
+                    <p class="text-gray-600 text-xs">Sinergi dalam mata pelajaran dan kegiatan. Klik untuk mencatat.</p>
+                </div>
+            </div>
+            
+            <!-- Menu: Komunikasi Wali Kelas -->
+            <div id="open-komunikasi-form-btn" class="card-container cursor-pointer">
+                <div class="card bg-white rounded-2xl p-5 h-full flex flex-col items-center text-center hover:bg-teal-50">
+                    <div class="bg-teal-100 p-3 rounded-full mb-3">
+                        <i data-lucide="clipboard-pen" class="w-8 h-8 text-teal-600"></i>
+                    </div>
+                    <h3 class="text-lg font-bold">Komunikasi Wali Kelas</h3>
+                    <p class="text-gray-600 text-xs">Koordinasi administrasi dan disiplin kelas. Klik untuk mencatat.</p>
+                </div>
+            </div>
+
+            <!-- Menu: Komunikasi BK -->
+            <div id="open-komunikasi-form-btn" class="card-container cursor-pointer">
+                <div class="card bg-white rounded-2xl p-5 h-full flex flex-col items-center text-center hover:bg-teal-50">
+                    <div class="bg-teal-100 p-3 rounded-full mb-3">
+                        <i data-lucide="handshake" class="w-8 h-8 text-teal-600"></i>
+                    </div>
+                    <h3 class="text-lg font-bold">Komunikasi BK</h3>
+                    <p class="text-gray-600 text-xs">Penanganan kasus siswa yang memerlukan intervensi. Klik untuk mencatat.</p>
+                </div>
+            </div>
+
+            <!-- Menu: Komunikasi Sekolah -->
+            <div id="open-komunikasi-form-btn" class="card-container cursor-pointer">
+                <div class="card bg-white rounded-2xl p-5 h-full flex flex-col items-center text-center hover:bg-teal-50">
+                    <div class="bg-teal-100 p-3 rounded-full mb-3">
+                        <i data-lucide="school" class="w-8 h-8 text-teal-600"></i>
+                    </div>
+                    <h3 class="text-lg font-bold">Komunikasi Sekolah</h3>
+                    <p class="text-gray-600 text-xs">Penyampaian kebijakan dan informasi umum. Klik untuk mencatat.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Karakter Page Container (Existing Hidden) -->
+    <div id="karakter-page" class="hidden-page container mx-auto p-4 md:p-8 lg:p-12">
+        <!-- Content remains unchanged for Karakter main menu -->
+        <header class="text-center mb-12">
+            <button id="back-to-main-from-karakter" class="flex items-center text-amber-600 hover:text-amber-800 transition-colors mb-6 mx-auto">
+                <i data-lucide="arrow-left-circle" class="w-6 h-6 mr-2"></i>
+                Kembali ke Menu Utama
+            </button>
+            <h1 class="gradient-text text-4xl md:text-5xl font-extrabold mb-3">
+                Aspek Pengembangan Karakter
+            </h1>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                Fokus pembimbingan Guru Wali pada nilai-nilai moral dan etika siswa.
+            </p>
+        </header>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 md:gap-8 max-w-4xl mx-auto">
+            
+            <!-- Menu: Karakter Sopan Santun -->
+            <div class="card-container cursor-pointer open-karakter-detail-form">
+                <div class="card bg-white rounded-2xl p-6 h-full flex flex-col items-center text-center hover:bg-amber-50">
+                    <div class="bg-amber-100 p-4 rounded-full mb-4">
+                        <i data-lucide="smile" class="w-10 h-10 text-amber-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Karakter Sopan Santun</h3>
+                    <p class="text-gray-600 text-sm">Pembiasaan perilaku hormat kepada guru dan orang tua. <strong>Klik untuk membuka formulir.</strong></p>
+                </div>
+            </div>
+
+            <!-- Menu: Karakter Etika -->
+            <div class="card-container cursor-pointer open-karakter-detail-form">
+                <div class="card bg-white rounded-2xl p-6 h-full flex flex-col items-center text-center hover:bg-amber-50">
+                    <div class="bg-amber-100 p-4 rounded-full mb-4">
+                        <i data-lucide="book-check" class="w-10 h-10 text-amber-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Karakter Etika</h3>
+                    <p class="text-gray-600 text-sm">Pemahaman dan penerapan etika pergaulan dan bermedia sosial. <strong>Klik untuk membuka formulir.</strong></p>
+                </div>
+            </div>
+
+            <!-- Menu: Karakter Ibadah -->
+            <div class="card-container cursor-pointer open-karakter-detail-form">
+                <div class="card bg-white rounded-2xl p-6 h-full flex flex-col items-center text-center hover:bg-amber-50">
+                    <div class="bg-amber-100 p-4 rounded-full mb-4">
+                        <i data-lucide="bell-ring" class="w-10 h-10 text-amber-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Karakter Ibadah</h3>
+                    <p class="text-gray-600 text-sm">Pengawasan dan penguatan pelaksanaan ibadah/kepercayaan masing-masing. <strong>Klik untuk membuka formulir.</strong></p>
+                </div>
+            </div>
+            
+            <!-- Menu: Karakter Sosial -->
+            <div class="card-container cursor-pointer open-karakter-detail-form">
+                <div class="card bg-white rounded-2xl p-6 h-full flex flex-col items-center text-center hover:bg-amber-50">
+                    <div class="bg-amber-100 p-4 rounded-full mb-4">
+                        <i data-lucide="heart" class="w-10 h-10 text-amber-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Karakter Sosial</h3>
+                    <p class="text-gray-600 text-sm">Melatih empati, kepedulian, dan kolaborasi dalam lingkungan sosial. <strong>Klik untuk membuka formulir.</strong></p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Pengelolaan Page Container (Existing Hidden) -->
+    <div id="pengelolaan-page" class="hidden-page container mx-auto p-4 md:p-8 lg:p-12">
+        <header class="text-center mb-12">
+            <button id="back-to-main-from-pengelolaan" class="flex items-center text-sky-600 hover:text-sky-800 transition-colors mb-6 mx-auto">
+                <i data-lucide="arrow-left-circle" class="w-6 h-6 mr-2"></i>
+                Kembali ke Menu Utama
+            </button>
+            <h1 class="gradient-text text-4xl md:text-5xl font-extrabold mb-3">
+                Administrasi Pengelolaan Kelas
+            </h1>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                Pencatatan dan dokumentasi esensial untuk tugas Guru Wali.
+            </p>
+        </header>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 md:gap-8 max-w-4xl mx-auto">
+            
+            <!-- Menu: Absensi Harian -->
+            <div class="card-container cursor-pointer open-administrasi-form" data-type="Absensi Harian">
+                <div class="card bg-white rounded-2xl p-6 h-full flex flex-col items-center text-center hover:bg-sky-50">
+                    <div class="bg-sky-100 p-4 rounded-full mb-4">
+                        <i data-lucide="calendar-check" class="w-10 h-10 text-sky-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Absensi Harian</h3>
+                    <p class="text-gray-600 text-sm">Catatan kehadiran dan ketidakhadiran siswa per hari. <strong>Klik untuk mencatat.</strong></p>
+                </div>
+            </div>
+
+            <!-- Menu: Catatan Harian -->
+            <div class="card-container cursor-pointer open-administrasi-form" data-type="Catatan Harian">
+                <div class="card bg-white rounded-2xl p-6 h-full flex flex-col items-center text-center hover:bg-sky-50">
+                    <div class="bg-sky-100 p-4 rounded-full mb-4">
+                        <i data-lucide="pencil" class="w-10 h-10 text-sky-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Catatan Harian</h3>
+                    <p class="text-gray-600 text-sm">Jurnal singkat peristiwa, perilaku, dan interaksi di kelas. <strong>Klik untuk mencatat.</strong></p>
+                </div>
+            </div>
+
+            <!-- Menu: Catatan Kemajuan -->
+            <div class="card-container cursor-pointer open-administrasi-form" data-type="Catatan Kemajuan">
+                <div class="card bg-white rounded-2xl p-6 h-full flex flex-col items-center text-center hover:bg-sky-50">
+                    <div class="bg-sky-100 p-4 rounded-full mb-4">
+                        <i data-lucide="trending-up" class="w-10 h-10 text-sky-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Catatan Kemajuan</h3>
+                    <p class="text-gray-600 text-sm">Rekaman perkembangan akademik, karakter, dan sosial siswa. <strong>Klik untuk mencatat.</strong></p>
+                </div>
+            </div>
+            
+            <!-- Menu: Catatan Administrasi -->
+            <div class="card-container cursor-pointer open-administrasi-form" data-type="Catatan Administrasi Lainnya">
+                <div class="card bg-white rounded-2xl p-6 h-full flex flex-col items-center text-center hover:bg-sky-50">
+                    <div class="bg-sky-100 p-4 rounded-full mb-4">
+                        <i data-lucide="folder-open" class="w-10 h-10 text-sky-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Catatan Administrasi</h3>
+                    <p class="text-gray-600 text-sm">Dokumentasi surat-surat, izin, dan data kelas lainnya. <strong>Klik untuk mencatat.</strong></p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    
+    <!-- Pemantauan Page Container (Existing Hidden) -->
+    <div id="pemantauan-page" class="hidden-page container mx-auto p-4 md:p-8 lg:p-12">
+        <header class="text-center mb-12">
+            <button id="back-to-main-from-pemantauan" class="flex items-center text-rose-600 hover:text-rose-800 transition-colors mb-6 mx-auto">
+                <i data-lucide="arrow-left-circle" class="w-6 h-6 mr-2"></i>
+                Kembali ke Menu Utama
+            </button>
+            <h1 class="gradient-text text-4xl md:text-5xl font-extrabold mb-3">
+                Aspek Pemantauan Perkembangan
+            </h1>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                Alat untuk mengamati dan mencatat pertumbuhan siswa secara kualitatif dan kuantitatif.
+            </p>
+        </header>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 md:gap-8 max-w-4xl mx-auto">
+            
+            <!-- Menu: Perkembangan Akademik -->
+            <div class="card-container cursor-pointer open-pemantauan-form" data-aspek="Akademik">
+                <div class="card bg-white rounded-2xl p-6 h-full flex flex-col items-center text-center hover:bg-rose-50">
+                    <div class="bg-rose-100 p-4 rounded-full mb-4">
+                        <i data-lucide="line-chart" class="w-10 h-10 text-rose-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Perkembangan Akademik</h3>
+                    <p class="text-gray-600 text-sm">Pemantauan nilai, motivasi belajar, dan strategi akademik siswa. <strong>Klik untuk mencatat.</strong></p>
+                </div>
+            </div>
+
+            <!-- Menu: Perkembangan Sosial -->
+            <div class="card-container cursor-pointer open-pemantauan-form" data-aspek="Sosial">
+                <div class="card bg-white rounded-2xl p-6 h-full flex flex-col items-center text-center hover:bg-rose-50">
+                    <div class="bg-rose-100 p-4 rounded-full mb-4">
+                        <i data-lucide="users-round" class="w-10 h-10 text-rose-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Perkembangan Sosial</h3>
+                    <p class="text-gray-600 text-sm">Pemantauan interaksi, empati, dan kemampuan kolaborasi siswa. <strong>Klik untuk mencatat.</strong></p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Catatan Komunikasi Form Page (Existing Hidden) -->
+    <div id="catatan-komunikasi-page" class="hidden-page container mx-auto p-4 md:p-8 lg:p-12">
+        <header class="text-center mb-12">
+            <button id="back-to-komunikasi-from-form" class="flex items-center text-teal-600 hover:text-teal-800 transition-colors mb-6 mx-auto">
+                <i data-lucide="arrow-left-circle" class="w-6 h-6 mr-2"></i>
+                Kembali ke Menu Komunikasi
+            </button>
+            <h1 class="gradient-text text-4xl md:text-5xl font-extrabold mb-3 text-teal-600">
+                Formulir Catatan Komunikasi
+            </h1>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                Dokumentasikan setiap interaksi penting dengan siswa, orang tua, atau pihak sekolah lainnya.
+            </p>
+        </header>
+
+        <div class="max-w-3xl mx-auto bg-white rounded-xl shadow-2xl p-6 md:p-10 border-t-4 border-teal-500">
+            <form id="komunikasi-log-form" class="space-y-6">
+                <!-- Field 1: Nama Siswa -->
+                <div>
+                    <label for="student-name-komunikasi" class="block text-sm font-medium text-gray-700 mb-1">Nama Siswa Terkait</label>
+                    <input type="text" id="student-name-komunikasi" name="student-name" placeholder="Masukkan nama lengkap siswa" required
+                           class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-teal-500 focus:border-teal-500 transition duration-150">
+                </div>
+                
+                <!-- Field 2: Tanggal -->
+                <div>
+                    <label for="log-date-komunikasi" class="block text-sm font-medium text-gray-700 mb-1">Tanggal Komunikasi</label>
+                    <input type="date" id="log-date-komunikasi" name="log-date" required
+                           class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-teal-500 focus:border-teal-500 transition duration-150">
+                </div>
+
+                <!-- Field 3: Pihak yang Dihubungi -->
+                <div>
+                    <label for="pihak-komunikasi" class="block text-sm font-medium text-gray-700 mb-1">Pihak yang Dihubungi</label>
+                    <select id="pihak-komunikasi" name="pihak-komunikasi" required
+                            class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-teal-500 focus:border-teal-500 transition duration-150">
+                        <option value="">Pilih Pihak</option>
+                        <option value="Siswa">Siswa</option>
+                        <option value="Orang Tua/Wali">Orang Tua/Wali</option>
+                        <option value="Guru Mata Pelajaran">Guru Mata Pelajaran</option>
+                        <option value="Wali Kelas">Wali Kelas</option>
+                        <option value="Staf BK">Staf BK</option>
+                        <option value="Pimpinan Sekolah">Pimpinan Sekolah</option>
+                    </select>
+                </div>
+
+                <!-- Field 4: Media Komunikasi -->
+                <div>
+                    <label for="media-komunikasi" class="block text-sm font-medium text-gray-700 mb-1">Media Komunikasi</label>
+                    <select id="media-komunikasi" name="media-komunikasi" required
+                            class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-teal-500 focus:border-teal-500 transition duration-150">
+                        <option value="">Pilih Media</option>
+                        <option value="Tatap Muka">Tatap Muka</option>
+                        <option value="Telepon/Video Call">Telepon/Video Call</option>
+                        <option value="Pesan Teks (WA, dll)">Pesan Teks (WA, dll)</option>
+                        <option value="Email">Email</option>
+                        <option value="Surat Resmi">Surat Resmi</option>
+                    </select>
+                </div>
+                
+                <!-- Field 5: Pokok Pembahasan -->
+                <div>
+                    <label for="topik-komunikasi" class="block text-sm font-medium text-gray-700 mb-1">Pokok Pembahasan</label>
+                    <textarea id="topik-komunikasi" name="topik-komunikasi" rows="3" placeholder="Contoh: Membahas penurunan motivasi belajar siswa, menginformasikan tentang kegiatan sekolah." required
+                              class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-teal-500 focus:border-teal-500 transition duration-150"></textarea>
+                </div>
+
+                <!-- Field 6: Hasil & Rencana Tindak Lanjut -->
+                <div>
+                    <label for="hasil-komunikasi" class="block text-sm font-medium text-gray-700 mb-1">Hasil & Rencana Tindak Lanjut</label>
+                    <textarea id="hasil-komunikasi" name="hasil-komunikasi" rows="4" placeholder="Contoh: Orang tua akan lebih mengawasi jam belajar anak di rumah. Akan dijadwalkan pertemuan lanjutan minggu depan." required
+                              class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-teal-500 focus:border-teal-500 transition duration-150"></textarea>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="pt-4">
+                    <button type="submit" class="w-full flex justify-center items-center py-3 px-4 border border-transparent rounded-lg shadow-lg text-sm font-medium text-white bg-teal-600 hover:bg-teal-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-teal-500 transition duration-150">
+                        <i data-lucide="save" class="w-5 h-5 mr-2"></i>
+                        Simpan Catatan Komunikasi
+                    </button>
+                </div>
+            </form>
+            <!-- Form Success Message Box (Hidden by default) -->
+            <div id="form-message-komunikasi" class="mt-6 p-4 text-sm rounded-lg border border-green-400 bg-green-50 text-green-700 hidden">
+                <p class="font-semibold">Catatan Komunikasi berhasil disimpan! (Fungsionalitas penyimpanan data akan diimplementasikan pada langkah selanjutnya).</p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Academic Guidance Form Page (Existing Hidden) -->
+    <div id="akademik-form-page" class="hidden-page container mx-auto p-4 md:p-8 lg:p-12">
+        <header class="text-center mb-12">
+            <button id="back-to-holistik-from-akademik" class="flex items-center text-blue-600 hover:text-blue-800 transition-colors mb-6 mx-auto">
+                <i data-lucide="arrow-left-circle" class="w-6 h-6 mr-2"></i>
+                Kembali ke Pilar Holistik
+            </button>
+            <h1 class="gradient-text text-4xl md:text-5xl font-extrabold mb-3 text-blue-600">
+                Formulir Pendampingan Akademik
+            </h1>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                Catat strategi belajar efektif dan kesulitan akademik yang dihadapi siswa.
+            </p>
+        </header>
+
+        <div class="max-w-3xl mx-auto bg-white rounded-xl shadow-2xl p-6 md:p-10 border-t-4 border-blue-500">
+            <form id="academic-guidance-form" class="space-y-6">
+                <!-- Field 1: Nama Siswa -->
+                <div>
+                    <label for="student-name-akademik" class="block text-sm font-medium text-gray-700 mb-1">Nama Siswa</label>
+                    <input type="text" id="student-name-akademik" name="student-name" placeholder="Masukkan nama lengkap siswa" required
+                           class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 transition duration-150">
+                </div>
+
+                <!-- Field 2: Tanggal Pendampingan -->
+                <div>
+                    <label for="guidance-date-akademik" class="block text-sm font-medium text-gray-700 mb-1">Tanggal Pendampingan</label>
+                    <input type="date" id="guidance-date-akademik" name="guidance-date" required
+                           class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 transition duration-150">
+                </div>
+
+                <!-- Field 3: Kesulitan Akademik yang Dihadapi -->
+                <div>
+                    <label for="academic-difficulty" class="block text-sm font-medium text-gray-700 mb-1">Kesulitan Akademik yang Dihadapi (Mata Pelajaran/Aspek)</label>
+                    <textarea id="academic-difficulty" name="academic-difficulty" rows="3" placeholder="Contoh: Kesulitan memahami konsep aljabar, kurang fokus saat daring." required
+                              class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 transition duration-150"></textarea>
+                </div>
+
+                <!-- Field 4: Strategi Belajar yang Ditawarkan -->
+                <div>
+                    <label for="learning-strategy" class="block text-sm font-medium text-gray-700 mb-1">Strategi Belajar Efektif yang Ditawarkan</label>
+                    <textarea id="learning-strategy" name="learning-strategy" rows="4" placeholder="Contoh: Metode Feynman, memecah tugas besar, menggunakan mind map untuk materi sulit." required
+                              class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 transition duration-150"></textarea>
+                </div>
+
+                <!-- Field 5: Komitmen Siswa -->
+                <div>
+                    <label for="student-commitment-akademik" class="block text-sm font-medium text-gray-700 mb-1">Komitmen Tindak Lanjut Siswa</label>
+                    <select id="student-commitment-akademik" name="student-commitment" required
+                            class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 transition duration-150">
+                        <option value="">Pilih Status</option>
+                        <option value="Sangat Baik">Sangat Baik (Siswa berkomitmen penuh)</option>
+                        <option value="Cukup Baik">Cukup Baik (Perlu pengawasan rutin)</option>
+                        <option value="Perlu Motivasi">Perlu Motivasi Lanjutan</option>
+                    </select>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="pt-4">
+                    <button type="submit" class="w-full flex justify-center items-center py-3 px-4 border border-transparent rounded-lg shadow-lg text-sm font-medium text-white bg-blue-600 hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 transition duration-150">
+                        <i data-lucide="save" class="w-5 h-5 mr-2"></i>
+                        Simpan Catatan Pendampingan Akademik
+                    </button>
+                </div>
+            </form>
+            <!-- Form Success Message Box (Hidden by default) -->
+            <div id="form-message-akademik" class="mt-6 p-4 text-sm rounded-lg border border-green-400 bg-green-50 text-green-700 hidden">
+                <p class="font-semibold">Catatan Akademik berhasil disimpan! (Fungsionalitas penyimpanan data akan diimplementasikan pada langkah selanjutnya).</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Character Guidance Form Page (Existing Hidden) -->
+    <div id="karakter-form-page" class="hidden-page container mx-auto p-4 md:p-8 lg:p-12">
+        <header class="text-center mb-12">
+            <div class="flex justify-center mb-6">
+                <button id="back-to-holistik-from-karakter-form" class="flex items-center text-green-600 hover:text-green-800 transition-colors mx-auto">
+                    <i data-lucide="arrow-left-circle" class="w-6 h-6 mr-2"></i>
+                    Kembali ke Pilar Holistik
+                </button>
+                <button id="back-to-karakter-page-from-form" class="hidden-page flex items-center text-green-600 hover:text-green-800 transition-colors mx-auto">
+                    <i data-lucide="arrow-left-circle" class="w-6 h-6 mr-2"></i>
+                    Kembali ke Menu Karakter
+                </button>
+            </div>
+            <h1 class="gradient-text text-4xl md:text-5xl font-extrabold mb-3 text-green-600">
+                Formulir Pendampingan Karakter
+            </h1>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                Catat upaya pembimbingan akhlak mulia, etika, dan nilai-nilai positif siswa.
+            </p>
+        </header>
+
+        <div class="max-w-3xl mx-auto bg-white rounded-xl shadow-2xl p-6 md:p-10 border-t-4 border-green-500">
+            <form id="character-guidance-form" class="space-y-6">
+                <!-- Field 1: Nama Siswa -->
+                <div>
+                    <label for="student-name-karakter" class="block text-sm font-medium text-gray-700 mb-1">Nama Siswa</label>
+                    <input type="text" id="student-name-karakter" name="student-name" placeholder="Masukkan nama lengkap siswa" required
+                           class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-green-500 focus:border-green-500 transition duration-150">
+                </div>
+
+                <!-- Field 2: Tanggal Pendampingan -->
+                <div>
+                    <label for="guidance-date-karakter" class="block text-sm font-medium text-gray-700 mb-1">Tanggal Pendampingan</label>
+                    <input type="date" id="guidance-date-karakter" name="guidance-date" required
+                           class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-green-500 focus:border-green-500 transition duration-150">
+                </div>
+
+                <!-- Field 3: Nilai Karakter yang Dibimbing -->
+                <div>
+                    <label for="character-value" class="block text-sm font-medium text-gray-700 mb-1">Nilai Karakter yang Menjadi Fokus Pembimbingan</label>
+                    <select id="character-value" name="character-value" required
+                            class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-green-500 focus:border-green-500 transition duration-150">
+                        <option value="">Pilih Nilai Karakter</option>
+                        <option value="Integritas/Kejujuran">Integritas/Kejujuran</option>
+                        <option value="Sopan Santun/Etika">Sopan Santun/Etika</option>
+                        <option value="Disiplin/Tanggung Jawab">Disiplin/Tanggung Jawab</option>
+                        <option value="Empati/Kepedulian">Empati/Kepedulian</option>
+                        <option value="Religius/Ketaatan Ibadah">Religius/Ketaatan Ibadah</option>
+                        <option value="Lainnya">Lainnya (Sebutkan di catatan)</option>
+                    </select>
+                </div>
+
+                <!-- Field 4: Tindakan/Intervensi Guru Wali -->
+                <div>
+                    <label for="guidance-action-karakter" class="block text-sm font-medium text-gray-700 mb-1">Tindakan atau Intervensi yang Dilakukan Guru Wali</label>
+                    <textarea id="guidance-action-karakter" name="guidance-action" rows="4" placeholder="Contoh: Memberikan sesi mentoring 1:1 tentang pentingnya etika berbicara, melibatkan dalam kegiatan sosial." required
+                              class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-green-500 focus:border-green-500 transition duration-150"></textarea>
+                </div>
+
+                <!-- Field 5: Perkembangan Siswa -->
+                <div>
+                    <label for="student-progress-karakter" class="block text-sm font-medium text-gray-700 mb-1">Tingkat Perkembangan Karakter Siswa</label>
+                    <select id="student-progress-karakter" name="student-progress" required
+                            class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-green-500 focus:border-green-500 transition duration-150">
+                        <option value="">Pilih Status Perkembangan</option>
+                        <option value="Sangat Memuaskan">Sangat Memuaskan (Perubahan positif signifikan)</option>
+                        <option value="Cukup Baik">Cukup Baik (Ada perbaikan, tapi belum konsisten)</option>
+                        <option value="Perlu Perhatian Khusus">Perlu Perhatian Khusus (Belum ada perubahan atau regresi)</option>
+                    </select>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="pt-4">
+                    <button type="submit" class="w-full flex justify-center items-center py-3 px-4 border border-transparent rounded-lg shadow-lg text-sm font-medium text-white bg-green-600 hover:bg-green-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-green-500 transition duration-150">
+                        <i data-lucide="save" class="w-5 h-5 mr-2"></i>
+                        Simpan Catatan Pendampingan Karakter
+                    </button>
+                </div>
+            </form>
+            <!-- Form Success Message Box (Hidden by default) -->
+            <div id="form-message-karakter" class="mt-6 p-4 text-sm rounded-lg border border-green-400 bg-green-50 text-green-700 hidden">
+                <p class="font-semibold">Catatan Karakter berhasil disimpan! (Fungsionalitas penyimpanan data akan diimplementasikan pada langkah selanjutnya).</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- KETERAMPILAN Guidance Form Page (NEW PAGE) -->
+    <div id="keterampilan-form-page" class="hidden-page container mx-auto p-4 md:p-8 lg:p-12">
+        <header class="text-center mb-12">
+            <button id="back-to-holistik-from-keterampilan-form" class="flex items-center text-yellow-600 hover:text-yellow-800 transition-colors mb-6 mx-auto">
+                <i data-lucide="arrow-left-circle" class="w-6 h-6 mr-2"></i>
+                Kembali ke Pilar Holistik
+            </button>
+            <h1 class="gradient-text text-4xl md:text-5xl font-extrabold mb-3 text-yellow-600">
+                Formulir Pendampingan Keterampilan & Minat
+            </h1>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                Catat upaya untuk mendorong dan memfasilitasi pengembangan bakat dan minat siswa di luar kelas.
+            </p>
+        </header>
+
+        <div class="max-w-3xl mx-auto bg-white rounded-xl shadow-2xl p-6 md:p-10 border-t-4 border-yellow-500">
+            <form id="keterampilan-guidance-form" class="space-y-6">
+                <!-- Field 1: Nama Siswa -->
+                <div>
+                    <label for="student-name-keterampilan" class="block text-sm font-medium text-gray-700 mb-1">Nama Siswa</label>
+                    <input type="text" id="student-name-keterampilan" name="student-name" placeholder="Masukkan nama lengkap siswa" required
+                           class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-yellow-500 focus:border-yellow-500 transition duration-150">
+                </div>
+
+                <!-- Field 2: Tanggal Pendampingan -->
+                <div>
+                    <label for="guidance-date-keterampilan" class="block text-sm font-medium text-gray-700 mb-1">Tanggal Pendampingan</label>
+                    <input type="date" id="guidance-date-keterampilan" name="guidance-date" required
+                           class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-yellow-500 focus:border-yellow-500 transition duration-150">
+                </div>
+
+                <!-- Field 3: Bakat/Minat yang Diidentifikasi -->
+                <div>
+                    <label for="student-talent" class="block text-sm font-medium text-gray-700 mb-1">Bakat/Minat Utama yang Diidentifikasi</label>
+                    <input type="text" id="student-talent" name="student-talent" placeholder="Contoh: Desain Grafis, Debat Bahasa Inggris, Futsal, Musik Klasik" required
+                           class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-yellow-500 focus:border-yellow-500 transition duration-150">
+                </div>
+
+                <!-- Field 4: Dukungan/Fasilitasi Guru Wali -->
+                <div>
+                    <label for="guidance-support" class="block text-sm font-medium text-gray-700 mb-1">Dukungan atau Fasilitasi yang Diberikan Guru Wali</label>
+                    <textarea id="guidance-support" name="guidance-support" rows="4" placeholder="Contoh: Menghubungkan siswa dengan klub ekstrakurikuler, memberikan rekomendasi lomba/turnamen, mencarikan mentor di luar sekolah." required
+                              class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-yellow-500 focus:border-yellow-500 transition duration-150"></textarea>
+                </div>
+
+                <!-- Field 5: Partisipasi Siswa -->
+                <div>
+                    <label for="student-participation" class="block text-sm font-medium text-gray-700 mb-1">Tingkat Partisipasi Siswa</label>
+                    <select id="student-participation" name="student-participation" required
+                            class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-yellow-500 focus:border-yellow-500 transition duration-150">
+                        <option value="">Pilih Status Partisipasi</option>
+                        <option value="Aktif dan Berprestasi">Aktif dan Berprestasi</option>
+                        <option value="Aktif Berpartisipasi">Aktif Berpartisipasi</option>
+                        <option value="Masih Mencari">Masih Mencari/Perlu Dorongan Lanjut</option>
+                    </select>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="pt-4">
+                    <button type="submit" class="w-full flex justify-center items-center py-3 px-4 border border-transparent rounded-lg shadow-lg text-sm font-medium text-white bg-yellow-600 hover:bg-yellow-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-yellow-500 transition duration-150">
+                        <i data-lucide="save" class="w-5 h-5 mr-2"></i>
+                        Simpan Catatan Pendampingan Keterampilan
+                    </button>
+                </div>
+            </form>
+            <!-- Form Success Message Box (Hidden by default) -->
+            <div id="form-message-keterampilan" class="mt-6 p-4 text-sm rounded-lg border border-green-400 bg-green-50 text-green-700 hidden">
+                <p class="font-semibold">Catatan Keterampilan berhasil disimpan! (Fungsionalitas penyimpanan data akan diimplementasikan pada langkah selanjutnya).</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- KOMPETENSI Guidance Form Page (NEW PAGE) -->
+    <div id="kompetensi-form-page" class="hidden-page container mx-auto p-4 md:p-8 lg:p-12">
+        <header class="text-center mb-12">
+            <button id="back-to-holistik-from-kompetensi-form" class="flex items-center text-purple-600 hover:text-purple-800 transition-colors mb-6 mx-auto">
+                <i data-lucide="arrow-left-circle" class="w-6 h-6 mr-2"></i>
+                Kembali ke Pilar Holistik
+            </button>
+            <h1 class="gradient-text text-4xl md:text-5xl font-extrabold mb-3 text-purple-600">
+                Formulir Pendampingan Kompetensi
+            </h1>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                Catat upaya pendampingan untuk kompetensi relevan seperti literasi digital dan berpikir kritis.
+            </p>
+        </header>
+
+        <div class="max-w-3xl mx-auto bg-white rounded-xl shadow-2xl p-6 md:p-10 border-t-4 border-purple-500">
+            <form id="kompetensi-guidance-form" class="space-y-6">
+                <!-- Field 1: Nama Siswa -->
+                <div>
+                    <label for="student-name-kompetensi" class="block text-sm font-medium text-gray-700 mb-1">Nama Siswa</label>
+                    <input type="text" id="student-name-kompetensi" name="student-name" placeholder="Masukkan nama lengkap siswa" required
+                           class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-purple-500 focus:border-purple-500 transition duration-150">
+                </div>
+
+                <!-- Field 2: Tanggal Pendampingan -->
+                <div>
+                    <label for="guidance-date-kompetensi" class="block text-sm font-medium text-gray-700 mb-1">Tanggal Pendampingan</label>
+                    <input type="date" id="guidance-date-kompetensi" name="guidance-date" required
+                           class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-purple-500 focus:border-purple-500 transition duration-150">
+                </div>
+
+                <!-- Field 3: Kompetensi yang Dikembangkan -->
+                <div>
+                    <label for="competency-developed" class="block text-sm font-medium text-gray-700 mb-1">Kompetensi yang Dikembangkan</label>
+                    <select id="competency-developed" name="competency-developed" required
+                            class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-purple-500 focus:border-purple-500 transition duration-150">
+                        <option value="">Pilih Kompetensi</option>
+                        <option value="Literasi Digital">Literasi Digital (Hoax, Etika Online, dll)</option>
+                        <option value="Berpikir Kritis">Berpikir Kritis (Analisis Informasi, Problem Solving)</option>
+                        <option value="Kreativitas">Kreativitas</option>
+                        <option value="Komunikasi Efektif">Komunikasi Efektif</option>
+                        <option value="Kolaborasi">Kolaborasi</option>
+                    </select>
+                </div>
+
+                <!-- Field 4: Aktivitas/Proyek Pendampingan -->
+                <div>
+                    <label for="guidance-activity-kompetensi" class="block text-sm font-medium text-gray-700 mb-1">Aktivitas atau Proyek Pendampingan</label>
+                    <textarea id="guidance-activity-kompetensi" name="guidance-activity" rows="4" placeholder="Contoh: Membuat proyek riset sederhana untuk menganalisis berita, sesi diskusi tentang jejak digital." required
+                              class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-purple-500 focus:border-purple-500 transition duration-150"></textarea>
+                </div>
+
+                <!-- Field 5: Tingkat Penguasaan Siswa -->
+                <div>
+                    <label for="student-mastery-level" class="block text-sm font-medium text-gray-700 mb-1">Tingkat Penguasaan Siswa</label>
+                    <select id="student-mastery-level" name="student-mastery-level" required
+                            class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-purple-500 focus:border-purple-500 transition duration-150">
+                        <option value="">Pilih Tingkat Penguasaan</option>
+                        <option value="Sangat Mahir">Sangat Mahir</option>
+                        <option value="Mahir">Mahir</option>
+                        <option value="Cukup">Cukup</option>
+                        <option value="Perlu Ditingkatkan">Perlu Ditingkatkan</option>
+                    </select>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="pt-4">
+                    <button type="submit" class="w-full flex justify-center items-center py-3 px-4 border border-transparent rounded-lg shadow-lg text-sm font-medium text-white bg-purple-600 hover:bg-purple-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-purple-500 transition duration-150">
+                        <i data-lucide="save" class="w-5 h-5 mr-2"></i>
+                        Simpan Catatan Pendampingan Kompetensi
+                    </button>
+                </div>
+            </form>
+            <!-- Form Success Message Box (Hidden by default) -->
+            <div id="form-message-kompetensi" class="mt-6 p-4 text-sm rounded-lg border border-green-400 bg-green-50 text-green-700 hidden">
+                <p class="font-semibold">Catatan Kompetensi berhasil disimpan! (Fungsionalitas penyimpanan data akan diimplementasikan pada langkah selanjutnya).</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Administrasi Form Page (NEW PAGE) -->
+    <div id="administrasi-form-page" class="hidden-page container mx-auto p-4 md:p-8 lg:p-12">
+        <header class="text-center mb-12">
+            <button id="back-to-pengelolaan-from-form" class="flex items-center text-sky-600 hover:text-sky-800 transition-colors mb-6 mx-auto">
+                <i data-lucide="arrow-left-circle" class="w-6 h-6 mr-2"></i>
+                Kembali ke Menu Pengelolaan
+            </button>
+            <h1 class="gradient-text text-4xl md:text-5xl font-extrabold mb-3 text-sky-600">
+                Formulir Catatan Administrasi
+            </h1>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                Dokumentasikan catatan harian, kemajuan, absensi, atau administrasi penting lainnya.
+            </p>
+        </header>
+
+        <div class="max-w-3xl mx-auto bg-white rounded-xl shadow-2xl p-6 md:p-10 border-t-4 border-sky-500">
+            <form id="administrasi-log-form" class="space-y-6">
+                <!-- Field 1: Nama Siswa -->
+                <div>
+                    <label for="student-name-administrasi" class="block text-sm font-medium text-gray-700 mb-1">Nama Siswa (Opsional jika catatan umum)</label>
+                    <input type="text" id="student-name-administrasi" name="student-name" placeholder="Masukkan nama lengkap siswa"
+                           class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-sky-500 focus:border-sky-500 transition duration-150">
+                </div>
+                
+                <!-- Field 2: Tanggal -->
+                <div>
+                    <label for="log-date-administrasi" class="block text-sm font-medium text-gray-700 mb-1">Tanggal Pencatatan</label>
+                    <input type="date" id="log-date-administrasi" name="log-date" required
+                           class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-sky-500 focus:border-sky-500 transition duration-150">
+                </div>
+
+                <!-- Field 3: Jenis Catatan -->
+                <div>
+                    <label for="record-type-administrasi" class="block text-sm font-medium text-gray-700 mb-1">Jenis Catatan</label>
+                    <select id="record-type-administrasi" name="record-type" required
+                            class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-sky-500 focus:border-sky-500 transition duration-150">
+                        <option value="Absensi Harian">Absensi Harian</option>
+                        <option value="Catatan Harian">Catatan Harian</option>
+                        <option value="Catatan Kemajuan">Catatan Kemajuan</option>
+                        <option value="Catatan Administrasi Lainnya">Catatan Administrasi Lainnya</option>
+                    </select>
+                </div>
+                
+                <!-- Field 4: Detail Catatan -->
+                <div>
+                    <label for="detail-administrasi" class="block text-sm font-medium text-gray-700 mb-1">Detail Catatan</label>
+                    <textarea id="detail-administrasi" name="detail-administrasi" rows="4" placeholder="Contoh: Siswa A izin sakit (surat terlampir), atau ringkasan kejadian penting di kelas hari ini." required
+                              class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-sky-500 focus:border-sky-500 transition duration-150"></textarea>
+                </div>
+
+                <!-- Field 5: Tindak Lanjut -->
+                <div>
+                    <label for="tindak-lanjut-administrasi" class="block text-sm font-medium text-gray-700 mb-1">Tindak Lanjut (Jika ada)</label>
+                    <textarea id="tindak-lanjut-administrasi" name="tindak-lanjut" rows="3" placeholder="Contoh: Menghubungi orang tua siswa A, menjadwalkan pertemuan, dll."
+                              class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-sky-500 focus:border-sky-500 transition duration-150"></textarea>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="pt-4">
+                    <button type="submit" class="w-full flex justify-center items-center py-3 px-4 border border-transparent rounded-lg shadow-lg text-sm font-medium text-white bg-sky-600 hover:bg-sky-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-sky-500 transition duration-150">
+                        <i data-lucide="save" class="w-5 h-5 mr-2"></i>
+                        Simpan Catatan Administrasi
+                    </button>
+                </div>
+            </form>
+            <!-- Form Success Message Box (Hidden by default) -->
+            <div id="form-message-administrasi" class="mt-6 p-4 text-sm rounded-lg border border-green-400 bg-green-50 text-green-700 hidden">
+                <p class="font-semibold">Catatan Administrasi berhasil disimpan!</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pemantauan Form Page (NEW PAGE) -->
+    <div id="pemantauan-form-page" class="hidden-page container mx-auto p-4 md:p-8 lg:p-12">
+        <header class="text-center mb-12">
+            <button id="back-to-pemantauan-from-form" class="flex items-center text-rose-600 hover:text-rose-800 transition-colors mb-6 mx-auto">
+                <i data-lucide="arrow-left-circle" class="w-6 h-6 mr-2"></i>
+                Kembali ke Menu Pemantauan
+            </button>
+            <h1 class="gradient-text text-4xl md:text-5xl font-extrabold mb-3 text-rose-600">
+                Formulir Catatan Pemantauan
+            </h1>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                Dokumentasikan observasi perkembangan akademik atau sosial siswa.
+            </p>
+        </header>
+
+        <div class="max-w-3xl mx-auto bg-white rounded-xl shadow-2xl p-6 md:p-10 border-t-4 border-rose-500">
+            <form id="pemantauan-log-form" class="space-y-6">
+                <!-- Field 1: Nama Siswa -->
+                <div>
+                    <label for="student-name-pemantauan" class="block text-sm font-medium text-gray-700 mb-1">Nama Siswa</label>
+                    <input type="text" id="student-name-pemantauan" name="student-name" placeholder="Masukkan nama lengkap siswa" required
+                           class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-rose-500 focus:border-rose-500 transition duration-150">
+                </div>
+                
+                <!-- Field 2: Tanggal -->
+                <div>
+                    <label for="log-date-pemantauan" class="block text-sm font-medium text-gray-700 mb-1">Tanggal Pemantauan</label>
+                    <input type="date" id="log-date-pemantauan" name="log-date" required
+                           class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-rose-500 focus:border-rose-500 transition duration-150">
+                </div>
+
+                <!-- Field 3: Aspek yang Dipantau -->
+                <div>
+                    <label for="aspek-pemantauan" class="block text-sm font-medium text-gray-700 mb-1">Aspek yang Dipantau</label>
+                    <select id="aspek-pemantauan" name="aspek" required
+                            class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-rose-500 focus:border-rose-500 transition duration-150">
+                        <option value="Akademik">Akademik</option>
+                        <option value="Sosial">Sosial</option>
+                    </select>
+                </div>
+                
+                <!-- Field 4: Detail Observasi -->
+                <div>
+                    <label for="detail-pemantauan" class="block text-sm font-medium text-gray-700 mb-1">Detail Observasi/Catatan</label>
+                    <textarea id="detail-pemantauan" name="detail-pemantauan" rows="4" placeholder="Contoh (Akademik): Menunjukkan peningkatan dalam partisipasi di kelas Matematika. Contoh (Sosial): Terlihat lebih aktif bergaul dengan teman sebayanya saat jam istirahat." required
+                              class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-rose-500 focus:border-rose-500 transition duration-150"></textarea>
+                </div>
+
+                <!-- Field 5: Rekomendasi/Tindak Lanjut -->
+                <div>
+                    <label for="tindak-lanjut-pemantauan" class="block text-sm font-medium text-gray-700 mb-1">Rekomendasi / Tindak Lanjut (Jika ada)</label>
+                    <textarea id="tindak-lanjut-pemantauan" name="tindak-lanjut" rows="3" placeholder="Contoh: Memberikan pujian secara personal, menyarankan untuk ikut serta dalam klub debat untuk meningkatkan kemampuan sosialnya."
+                              class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-rose-500 focus:border-rose-500 transition duration-150"></textarea>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="pt-4">
+                    <button type="submit" class="w-full flex justify-center items-center py-3 px-4 border border-transparent rounded-lg shadow-lg text-sm font-medium text-white bg-rose-600 hover:bg-rose-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-rose-500 transition duration-150">
+                        <i data-lucide="save" class="w-5 h-5 mr-2"></i>
+                        Simpan Catatan Pemantauan
+                    </button>
+                </div>
+            </form>
+            <!-- Form Success Message Box (Hidden by default) -->
+            <div id="form-message-pemantauan" class="mt-6 p-4 text-sm rounded-lg border border-green-400 bg-green-50 text-green-700 hidden">
+                <p class="font-semibold">Catatan Pemantauan berhasil disimpan!</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Jangka Panjang Form Page (NEW PAGE) -->
+    <div id="jangka-panjang-form-page" class="hidden-page container mx-auto p-4 md:p-8 lg:p-12">
+        <header class="text-center mb-12">
+            <button id="back-to-jangka-panjang-from-form" class="flex items-center text-pink-600 hover:text-pink-800 transition-colors mb-6 mx-auto">
+                <i data-lucide="arrow-left-circle" class="w-6 h-6 mr-2"></i>
+                Kembali ke Menu Pendampingan Jangka Panjang
+            </button>
+            <h1 class="gradient-text text-4xl md:text-5xl font-extrabold mb-3 text-pink-600">
+                Formulir Pendampingan Jangka Panjang
+            </h1>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                Catat rekam jejak perkembangan siswa secara berkelanjutan.
+            </p>
+        </header>
+
+        <div class="max-w-3xl mx-auto bg-white rounded-xl shadow-2xl p-6 md:p-10 border-t-4 border-pink-500">
+            <form id="jangka-panjang-log-form" class="space-y-6">
+                <!-- Field 1: Nama Siswa -->
+                <div>
+                    <label for="student-name-jangka" class="block text-sm font-medium text-gray-700 mb-1">Nama Siswa</label>
+                    <input type="text" id="student-name-jangka" name="student-name" placeholder="Masukkan nama lengkap siswa" required
+                           class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-pink-500 focus:border-pink-500 transition duration-150">
+                </div>
+
+                <!-- Field 2: Tanggal -->
+                <div>
+                    <label for="log-date-jangka" class="block text-sm font-medium text-gray-700 mb-1">Tanggal Pencatatan</label>
+                    <input type="date" id="log-date-jangka" name="log-date" required
+                           class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-pink-500 focus:border-pink-500 transition duration-150">
+                </div>
+
+                <!-- Field 3: Jenis Catatan -->
+                <div>
+                    <label for="record-type-jangka" class="block text-sm font-medium text-gray-700 mb-1">Jenis Catatan Jangka Panjang</label>
+                    <select id="record-type-jangka" name="record-type" required
+                            class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-pink-500 focus:border-pink-500 transition duration-150">
+                        <option value="Profil Awal Siswa">Profil Awal Siswa</option>
+                        <option value="Rencana Pengembangan Diri">Rencana Pengembangan Diri (RPD)</option>
+                        <option value="Catatan Perkembangan Tahunan">Catatan Perkembangan Tahunan</option>
+                        <option value="Portofolio Karya Siswa">Portofolio Karya Siswa</option>
+                        <option value="Persiapan Karir & Studi Lanjut">Persiapan Karir & Studi Lanjut</option>
+                        <option value="Laporan Akhir & Alumni">Laporan Akhir & Alumni</option>
+                    </select>
+                </div>
+                
+                <!-- Field 4: Detail Catatan -->
+                <div>
+                    <label for="detail-jangka" class="block text-sm font-medium text-gray-700 mb-1">Detail Catatan / Observasi</label>
+                    <textarea id="detail-jangka" name="detail-jangka" rows="4" placeholder="Contoh: Siswa menunjukkan minat besar pada bidang seni rupa saat wawancara awal." required
+                              class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-pink-500 focus:border-pink-500 transition duration-150"></textarea>
+                </div>
+
+                <!-- Field 5: Rencana Tindak Lanjut -->
+                <div>
+                    <label for="tindak-lanjut-jangka" class="block text-sm font-medium text-gray-700 mb-1">Rencana Tindak Lanjut</label>
+                    <textarea id="tindak-lanjut-jangka" name="tindak-lanjut" rows="3" placeholder="Contoh: Mengarahkan siswa ke ekstrakurikuler seni, menjadwalkan pertemuan rutin untuk memantau RPD."
+                              class="form-input mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-pink-500 focus:border-pink-500 transition duration-150"></textarea>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="pt-4">
+                    <button type="submit" class="w-full flex justify-center items-center py-3 px-4 border border-transparent rounded-lg shadow-lg text-sm font-medium text-white bg-pink-600 hover:bg-pink-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-pink-500 transition duration-150">
+                        <i data-lucide="save" class="w-5 h-5 mr-2"></i>
+                        Simpan Catatan
+                    </button>
+                </div>
+            </form>
+            <!-- Form Success Message Box (Hidden by default) -->
+            <div id="form-message-jangka" class="mt-6 p-4 text-sm rounded-lg border border-green-400 bg-green-50 text-green-700 hidden">
+                <p class="font-semibold">Catatan Pendampingan Jangka Panjang berhasil disimpan!</p>
+            </div>
+        </div>
+    </div>
+
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Page Navigation Logic
+        const mainPage = document.getElementById('main-page');
+        const holistikPage = document.getElementById('holistik-page');
+        const jangkaPanjangPage = document.getElementById('jangka-panjang-page'); 
+        const komunikasiPage = document.getElementById('komunikasi-page'); 
+        const karakterPage = document.getElementById('karakter-page'); 
+        const pengelolaanPage = document.getElementById('pengelolaan-page');
+        const pemantauanPage = document.getElementById('pemantauan-page');
+        const akademikFormPage = document.getElementById('akademik-form-page'); 
+        const karakterFormPage = document.getElementById('karakter-form-page'); 
+        const keterampilanFormPage = document.getElementById('keterampilan-form-page');
+        const kompetensiFormPage = document.getElementById('kompetensi-form-page');
+        const catatanKomunikasiPage = document.getElementById('catatan-komunikasi-page');
+        const administrasiFormPage = document.getElementById('administrasi-form-page');
+        const pemantauanFormPage = document.getElementById('pemantauan-form-page');
+        const jangkaPanjangFormPage = document.getElementById('jangka-panjang-form-page'); // NEW
+
+        // Navigation buttons
+        const openHolistikBtn = document.getElementById('open-holistik-page');
+        const openJangkaPanjangBtn = document.getElementById('open-jangka-panjang-page'); 
+        const openKomunikasiBtn = document.getElementById('open-komunikasi-page');
+        const openKarakterBtn = document.getElementById('open-karakter-page'); 
+        const openPengelolaanBtn = document.getElementById('open-pengelolaan-page');
+        const openPemantauanBtn = document.getElementById('open-pemantauan-page');
+        const openAkademikFormBtn = document.getElementById('open-akademik-form'); 
+        const openKarakterFormBtn = document.getElementById('open-karakter-form'); 
+        const openKeterampilanFormBtn = document.getElementById('open-keterampilan-form');
+        const openKompetensiFormBtn = document.getElementById('open-kompetensi-form');
+        const openKomunikasiFormBtns = document.querySelectorAll('#open-komunikasi-form-btn');
+        const openKarakterDetailFormBtns = document.querySelectorAll('.open-karakter-detail-form');
+        const openAdministrasiFormBtns = document.querySelectorAll('.open-administrasi-form');
+        const openPemantauanFormBtns = document.querySelectorAll('.open-pemantauan-form');
+        const openJangkaPanjangFormBtns = document.querySelectorAll('.open-jangka-panjang-form'); // NEW
+
+        // Back buttons
+        const backToMainFromHolistikBtn = document.getElementById('back-to-main-from-holistik');
+        const backToMainFromJangkaBtn = document.getElementById('back-to-main-from-jangka'); 
+        const backToMainFromKomunikasiBtn = document.getElementById('back-to-main-from-komunikasi'); 
+        const backToMainFromKarakterBtn = document.getElementById('back-to-main-from-karakter'); 
+        const backToMainFromPengelolaanBtn = document.getElementById('back-to-main-from-pengelolaan');
+        const backToMainFromPemantauanBtn = document.getElementById('back-to-main-from-pemantauan');
+        const backToHolistikFromAkademikBtn = document.getElementById('back-to-holistik-from-akademik'); 
+        const backToHolistikFromKarakterFormBtn = document.getElementById('back-to-holistik-from-karakter-form');
+        const backToHolistikFromKeterampilanFormBtn = document.getElementById('back-to-holistik-from-keterampilan-form');
+        const backToHolistikFromKompetensiFormBtn = document.getElementById('back-to-holistik-from-kompetensi-form');
+        const backToKomunikasiFromFormBtn = document.getElementById('back-to-komunikasi-from-form');
+        const backToKarakterPageFromFormBtn = document.getElementById('back-to-karakter-page-from-form');
+        const backToPengelolaanFromFormBtn = document.getElementById('back-to-pengelolaan-from-form');
+        const backToPemantauanFromFormBtn = document.getElementById('back-to-pemantauan-from-form');
+        const backToJangkaPanjangFromFormBtn = document.getElementById('back-to-jangka-panjang-from-form'); // NEW
+
+        // All pages array for easier management
+        const allPages = [
+            mainPage, 
+            holistikPage, 
+            jangkaPanjangPage, 
+            komunikasiPage, 
+            karakterPage, 
+            pengelolaanPage, 
+            pemantauanPage,
+            akademikFormPage,
+            karakterFormPage,
+            keterampilanFormPage,
+            kompetensiFormPage,
+            catatanKomunikasiPage,
+            administrasiFormPage,
+            pemantauanFormPage,
+            jangkaPanjangFormPage // ADDED
+        ];
+
+        // Function to navigate to a specific page
+        function navigateTo(targetPage) {
+            allPages.forEach(page => {
+                if (page === targetPage) {
+                    page.classList.remove('hidden-page');
+                } else {
+                    page.classList.add('hidden-page');
+                }
+            });
+            // Re-render Lucide icons for the new page content
+            lucide.createIcons();
+            // Scroll to top when navigating
+            window.scrollTo(0, 0); 
+        }
+
+        // Event listeners for navigation
+        if (openHolistikBtn) {
+            openHolistikBtn.addEventListener('click', () => navigateTo(holistikPage));
+        }
+        
+        if (openJangkaPanjangBtn) {
+            openJangkaPanjangBtn.addEventListener('click', () => navigateTo(jangkaPanjangPage));
+        }
+        
+        if (openKomunikasiBtn) {
+            openKomunikasiBtn.addEventListener('click', () => navigateTo(komunikasiPage));
+        }
+        
+        if (openKarakterBtn) {
+            openKarakterBtn.addEventListener('click', () => navigateTo(karakterPage));
+        }
+        
+        if (openPengelolaanBtn) {
+            openPengelolaanBtn.addEventListener('click', () => navigateTo(pengelolaanPage));
+        }
+        
+        if (openPemantauanBtn) {
+            openPemantauanBtn.addEventListener('click', () => navigateTo(pemantauanPage));
+        }
+        
+        // Navigation: Open Academic Form Page
+        if (openAkademikFormBtn) {
+            openAkademikFormBtn.addEventListener('click', () => navigateTo(akademikFormPage));
+        }
+
+        // Navigation: Open Character Form Page
+        if (openKarakterFormBtn) {
+            openKarakterFormBtn.addEventListener('click', () => {
+                document.getElementById('back-to-holistik-from-karakter-form').classList.remove('hidden-page');
+                document.getElementById('back-to-karakter-page-from-form').classList.add('hidden-page');
+                navigateTo(karakterFormPage);
+            });
+        }
+        
+        // NEW NAVIGATION: Open Keterampilan Form Page
+        if (openKeterampilanFormBtn) {
+            openKeterampilanFormBtn.addEventListener('click', () => navigateTo(keterampilanFormPage));
+        }
+
+        // NEW NAVIGATION: Open Kompetensi Form Page
+        if (openKompetensiFormBtn) {
+            openKompetensiFormBtn.addEventListener('click', () => navigateTo(kompetensiFormPage));
+        }
+
+        // NEW NAVIGATION: Open Komunikasi Log Form
+        openKomunikasiFormBtns.forEach(btn => {
+            btn.addEventListener('click', () => navigateTo(catatanKomunikasiPage));
+        });
+
+        // NEW NAVIGATION: Open Character Detail Form from Karakter Page
+        openKarakterDetailFormBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.getElementById('back-to-holistik-from-karakter-form').classList.add('hidden-page');
+                document.getElementById('back-to-karakter-page-from-form').classList.remove('hidden-page');
+                navigateTo(karakterFormPage);
+            });
+        });
+        
+        // NEW NAVIGATION: Open Administrasi Log Form from Pengelolaan Page
+        openAdministrasiFormBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const recordType = btn.dataset.type;
+                const recordTypeSelect = document.getElementById('record-type-administrasi');
+                if (recordTypeSelect) {
+                    recordTypeSelect.value = recordType;
+                }
+                navigateTo(administrasiFormPage);
+            });
+        });
+
+        // NEW NAVIGATION: Open Pemantauan Log Form from Pemantauan Page
+        openPemantauanFormBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const aspek = btn.dataset.aspek;
+                const aspekSelect = document.getElementById('aspek-pemantauan');
+                if (aspekSelect) {
+                    aspekSelect.value = aspek;
+                }
+                navigateTo(pemantauanFormPage);
+            });
+        });
+
+        // NEW NAVIGATION: Open Jangka Panjang Form from Jangka Panjang Page
+        openJangkaPanjangFormBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const recordType = btn.dataset.type;
+                const recordTypeSelect = document.getElementById('record-type-jangka');
+                if (recordTypeSelect) {
+                    recordTypeSelect.value = recordType;
+                }
+                navigateTo(jangkaPanjangFormPage);
+            });
+        });
+
+        // Event listeners for back buttons
+        const backButtons = [
+            backToMainFromHolistikBtn, 
+            backToMainFromJangkaBtn, 
+            backToMainFromKomunikasiBtn,
+            backToMainFromKarakterBtn,
+            backToMainFromPengelolaanBtn,
+            backToMainFromPemantauanBtn
+        ];
+
+        backButtons.forEach(btn => {
+            if (btn) {
+                btn.addEventListener('click', () => navigateTo(mainPage));
+            }
+        });
+        
+        // Back Button: From Academic Form to Holistik Page
+        if (backToHolistikFromAkademikBtn) {
+            backToHolistikFromAkademikBtn.addEventListener('click', () => navigateTo(holistikPage));
+        }
+
+        // Back Button: From Character Form to Holistik Page
+        if (backToHolistikFromKarakterFormBtn) {
+            backToHolistikFromKarakterFormBtn.addEventListener('click', () => navigateTo(holistikPage));
+        }
+        
+        // NEW BACK BUTTON: From Keterampilan Form to Holistik Page
+        if (backToHolistikFromKeterampilanFormBtn) {
+            backToHolistikFromKeterampilanFormBtn.addEventListener('click', () => navigateTo(holistikPage));
+        }
+        
+        // NEW BACK BUTTON: From Kompetensi Form to Holistik Page
+        if (backToHolistikFromKompetensiFormBtn) {
+            backToHolistikFromKompetensiFormBtn.addEventListener('click', () => navigateTo(holistikPage));
+        }
+        
+        // NEW BACK BUTTON: From Komunikasi Log Form to Komunikasi Page
+        if (backToKomunikasiFromFormBtn) {
+            backToKomunikasiFromFormBtn.addEventListener('click', () => navigateTo(komunikasiPage));
+        }
+
+        // NEW BACK BUTTON: From Karakter Form to Karakter Page
+        if (backToKarakterPageFromFormBtn) {
+            backToKarakterPageFromFormBtn.addEventListener('click', () => navigateTo(karakterPage));
+        }
+
+        // NEW BACK BUTTON: From Administrasi Form to Pengelolaan Page
+        if (backToPengelolaanFromFormBtn) {
+            backToPengelolaanFromFormBtn.addEventListener('click', () => navigateTo(pengelolaanPage));
+        }
+
+        // NEW BACK BUTTON: From Pemantauan Form to Pemantauan Page
+        if (backToPemantauanFromFormBtn) {
+            backToPemantauanFromFormBtn.addEventListener('click', () => navigateTo(pemantauanPage));
+        }
+
+        // NEW BACK BUTTON: From Jangka Panjang Form to Jangka Panjang Page
+        if (backToJangkaPanjangFromFormBtn) {
+            backToJangkaPanjangFromFormBtn.addEventListener('click', () => navigateTo(jangkaPanjangPage));
+        }
+
+        // --- Form Submission Handlers (Mock saves) ---
+
+        // 1. Academic Form
+        const academicForm = document.getElementById('academic-guidance-form');
+        const formMessageAkademik = document.getElementById('form-message-akademik');
+
+        if (academicForm) {
+            academicForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                formMessageAkademik.classList.remove('hidden');
+                setTimeout(() => {
+                    academicForm.reset();
+                    formMessageAkademik.classList.add('hidden');
+                }, 2000);
+            });
+        }
+        
+        // 2. Character Form
+        const characterForm = document.getElementById('character-guidance-form');
+        const formMessageKarakter = document.getElementById('form-message-karakter');
+
+        if (characterForm) {
+            characterForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                formMessageKarakter.classList.remove('hidden');
+                setTimeout(() => {
+                    characterForm.reset();
+                    formMessageKarakter.classList.add('hidden');
+                }, 2000);
+            });
+        }
+
+        // 3. Keterampilan Form
+        const keterampilanForm = document.getElementById('keterampilan-guidance-form');
+        const formMessageKeterampilan = document.getElementById('form-message-keterampilan');
+
+        if (keterampilanForm) {
+            keterampilanForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                formMessageKeterampilan.classList.remove('hidden');
+                setTimeout(() => {
+                    keterampilanForm.reset();
+                    formMessageKeterampilan.classList.add('hidden');
+                }, 2000);
+            });
+        }
+
+        // 4. Kompetensi Form
+        const kompetensiForm = document.getElementById('kompetensi-guidance-form');
+        const formMessageKompetensi = document.getElementById('form-message-kompetensi');
+
+        if (kompetensiForm) {
+            kompetensiForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                formMessageKompetensi.classList.remove('hidden');
+                setTimeout(() => {
+                    kompetensiForm.reset();
+                    formMessageKompetensi.classList.add('hidden');
+                }, 2000);
+            });
+        }
+        
+        // 5. Komunikasi Log Form
+        const komunikasiLogForm = document.getElementById('komunikasi-log-form');
+        const formMessageKomunikasi = document.getElementById('form-message-komunikasi');
+
+        if (komunikasiLogForm) {
+            komunikasiLogForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                formMessageKomunikasi.classList.remove('hidden');
+                setTimeout(() => {
+                    komunikasiLogForm.reset();
+                    formMessageKomunikasi.classList.add('hidden');
+                }, 2000);
+            });
+        }
+        
+        // 6. Administrasi Log Form
+        const administrasiLogForm = document.getElementById('administrasi-log-form');
+        const formMessageAdministrasi = document.getElementById('form-message-administrasi');
+
+        if (administrasiLogForm) {
+            administrasiLogForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                formMessageAdministrasi.classList.remove('hidden');
+                setTimeout(() => {
+                    administrasiLogForm.reset();
+                    formMessageAdministrasi.classList.add('hidden');
+                }, 2000);
+            });
+        }
+
+        // 7. Pemantauan Log Form
+        const pemantauanLogForm = document.getElementById('pemantauan-log-form');
+        const formMessagePemantauan = document.getElementById('form-message-pemantauan');
+
+        if (pemantauanLogForm) {
+            pemantauanLogForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                formMessagePemantauan.classList.remove('hidden');
+                setTimeout(() => {
+                    pemantauanLogForm.reset();
+                    formMessagePemantauan.classList.add('hidden');
+                }, 2000);
+            });
+        }
+
+        // 8. Jangka Panjang Log Form (NEW)
+        const jangkaPanjangLogForm = document.getElementById('jangka-panjang-log-form');
+        const formMessageJangka = document.getElementById('form-message-jangka');
+
+        if (jangkaPanjangLogForm) {
+            jangkaPanjangLogForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                formMessageJangka.classList.remove('hidden');
+                setTimeout(() => {
+                    jangkaPanjangLogForm.reset();
+                    formMessageJangka.classList.add('hidden');
+                }, 2000);
+            });
+        }
+
+        // Initialize the app by showing only the main page
+        navigateTo(mainPage);
+    </script>
+</body>
+</html>
